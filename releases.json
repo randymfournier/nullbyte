@@ -11,6 +11,14 @@
       "sha256": "ee0000699d8a8d8a00d7e5b602b858463df0668ca0823769e49b53402d9eb87c"
     },
     {
+      "uniqueId": "NullByte.DinoSize",
+      "name": "NullByte DinoSize",
+      "version": "1.0.0-beta.5",
+      "downloadUrl": "https://github.com/randymfournier/nullbyte/releases/download/nb-nullbyte.dinosize-v1.0.0-beta.5/NullByte-DinoSize_v1.0.0-beta.5.zip",
+      "releaseNotes": "# NullByte DinoSize v1.0.0-beta.5\r\n\r\n## Fix for 0 Rex draws\r\nIn beta.4 the drawing patch was active (animal draws increasing), but every dinosaur without a legacy marker was given a new hatch date the first time it was drawn. That made even long-owned dinosaurs start at day 0, and the method returned before loading the Pepper Rex texture. This version reads \u0060FarmAnimal.age\u0060 from the save as the primary growth measure, preserves existing legacy markers, and loads the texture before the hatchling-age check.\r\n\r\n### Build and auto-deploy\r\nClose Stardew Valley. In the NullByteDinoSize project folder run:\r\n\r\n\u0060\u0060\u0060powershell\r\ndotnet build -c Release\r\n\u0060\u0060\u0060\r\n\r\nAs in beta.4, the build deploys the DLL and manifest to the game Mods directory and preserves config.json. Start through SMAPI, visit the coop, then enter \u0060dinosize_status\u0060. Mature dinosaurs should produce Rex draws greater than zero; if not, copy the DinoSize error and \u0027saw dinosaur\u0027 lines from SMAPI. We cannot verify game runtime behavior without a local Stardew install.",
+      "sha256": "4dd0a95043ef371aa217066b2e5a5247a1187de350b22417412522c8c12babba"
+    },
+    {
       "uniqueId": "NullByte.HandOff",
       "name": "NullByte HandOff",
       "version": "0.1.4",
